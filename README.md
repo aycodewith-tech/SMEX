@@ -139,11 +139,6 @@ across whichever one you launch:
 
 These are real and worth knowing before you file a bug:
 
-- **`smex.py`'s window is not a terminal emulator.** It is *terminal-styled*.
-  It uses `TERM=dumb` semantics, so there is no colour escape handling and no
-  cursor addressing. `vim`, `htop` and `less` will render badly or not at all.
-  The `--shell-only` mode runs a genuine PTY, but it is a command runner, not a
-  VT100 emulator. Real emulation needs `pyte` or similar — not currently wired in.
 - **Plugin readiness is global, not per-plugin.** The UI calls `is_ready()` on
   the manager, which reports overall state rather than the state of an
   individual named plugin.
