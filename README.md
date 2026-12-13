@@ -27,6 +27,7 @@ These are shared by all three entry points and are not meant to be run directly:
 | `tools.py` | `FileTools`, `HttpTools`, `ProcessTools`, `WebTools`, `Clipboard`, `TermuxBridge`, `Launcher`, `SystemInfo`, … |
 | `plugins.py` | `Plugin`, `PluginManager`, `MCPClient`, `MCPManager`, `RealtimeServer` |
 | `brain.py` | LLM adapters, `call_llm_tools`, `AgentManager`, `Scheduler`, `TaskMonitor`, `ConfirmationBroker` |
+| `app.py` | Single File Engine for Terminal.py, `call_llm_tools`, `AgentManager`, `Scheduler`, `TaskMonitor`, `ConfirmationBroker` |
 | `ui.py` | `AIAgentApp` and every window/dialog/theme helper — **edit this to change the look** |
 | `tui.py` | Text-UI design system used by `terminal.py` |
 | `ui_manager.py` | Management UI helpers |
