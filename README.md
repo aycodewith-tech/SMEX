@@ -169,4 +169,4 @@ python3 smex.py --selftest    # terminal edition checks
 
 MIT — see `LICENSE`.
 
-Copyright (c) 2025 SMEX
+Copyright (c) 2026 SMEX
