@@ -45,6 +45,21 @@ There are no backwards imports.
   it via your package manager, or use `terminal.py`, which needs no GUI at all.
 
 ---
+## Installation
+
+```bash
+git clone https://github.com/aycodewith-tech/SMEX.git
+cd SMEX
+
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt   # or: pip install requests
+
+# Optional extras
+pip install aiohttp beautifulsoup4 playwright
+playwright install chromium
+```
+
 
 ## Quick start
 
